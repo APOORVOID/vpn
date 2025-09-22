@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <!-- Background Colors -->
+    <color name="background">#0F1629</color>
+    <color name="foreground">#F8FAFC</color>
+
+    <!-- Card Colors -->
+    <color name="card">#1E293B</color>
+    <color name="card_foreground">#F8FAFC</color>
+
+    <!-- Primary Colors -->
+    <color name="primary">#00BFFF</color>
+    <color name="primary_foreground">#0F1629</color>
+
+    <!-- Secondary Colors -->
+    <color name="secondary">#334155</color>
+    <color name="secondary_foreground">#F8FAFC</color>
+
+    <!-- Status Colors -->
+    <color name="success">#10B981</color>
+    <color name="success_foreground">#0F1629</color>
+
+    <color name="warning">#F59E0B</color>
+    <color name="warning_foreground">#0F1629</color>
+
+    <color name="destructive">#EF4444</color>
+    <color name="destructive_foreground">#F8FAFC</color>
+
+    <!-- VPN Specific Colors -->
+    <color name="vpn_connected">#10B981</color>
+    <color name="vpn_connecting">#F59E0B</color>
+    <color name="vpn_disconnected">#EF4444</color>
+
+    <!-- Text Colors -->
+    <color name="muted_foreground">#94A3B8</color>
+
+    <!-- Border Colors -->
+    <color name="border">#475569</color>
+    <color name="input">#334155</color>
+
+    <!-- Accent Colors -->
+    <color name="accent">#00E5FF</color>
+    <color name="accent_foreground">#0F1629</color>
+
+    <!-- Transparent Colors -->
+    <color name="transparent">#00000000</color>
+    <color name="semi_transparent_black">#80000000</color>
+    <color name="semi_transparent_white">#80FFFFFF</color>
+
+</resources>
