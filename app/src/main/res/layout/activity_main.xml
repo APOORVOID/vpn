@@ -108,14 +108,13 @@
                     android:id="@+id/btn_connection_toggle"
                     android:layout_width="match_parent"
                     android:layout_height="56dp"
-                    app:cardBackgroundColor="#1E293B"
+                    android:background="@drawable/button_disconnected"
                     android:drawableStart="@drawable/ic_power"
-                    android:drawablePadding="8dp"
+                    android:drawablePadding="2dp"
                     android:text="Connect"
                     android:textColor="@color/destructive_foreground"
                     android:textSize="16sp"
                     android:textStyle="bold" />
-
             </LinearLayout>
 
         </androidx.cardview.widget.CardView>
